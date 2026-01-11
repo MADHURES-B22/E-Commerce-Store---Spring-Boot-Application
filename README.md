@@ -75,9 +75,3 @@ For POST/PUT requests, use:
 	 with:
 		product → JSON data
 		imageFile → Image file
-
-🎯 Project Highlights
-Real-world REST API design
-Efficient database handling with JPA
-Image storage and retrieval integration
-Clean and scalable backend architecture
